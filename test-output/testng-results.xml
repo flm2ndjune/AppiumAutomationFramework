@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="6" passed="2" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-21T09:57:00 IST" name="Suite" finished-at="2025-11-21T09:59:34 IST" duration-ms="154747">
+    <groups>
+      <group name="endToEnd">
+        <method signature="TC_1_addProductsToCartAndPlaceOrder.validationOfCartJourney(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:AndroidTests.TC_1_addProductsToCartAndPlaceOrder@10d68fcd]" name="validationOfCartJourney" class="AndroidTests.TC_1_addProductsToCartAndPlaceOrder"/>
+      </group> <!-- endToEnd -->
+      <group name="Smoke">
+        <method signature="TC_3_ValidateSignUpPage.fillForm()[pri:0, instance:AndroidTests.TC_3_ValidateSignUpPage@1ce24091]" name="fillForm" class="AndroidTests.TC_3_ValidateSignUpPage"/>
+        <method signature="TC_3_ValidateSignUpPage.validateErrorMessage()[pri:0, instance:AndroidTests.TC_3_ValidateSignUpPage@1ce24091]" name="validateErrorMessage" class="AndroidTests.TC_3_ValidateSignUpPage"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-11-21T09:57:00 IST" name="validateFormPage" finished-at="2025-11-21T09:57:36 IST" duration-ms="36873">
+      <class name="AndroidTests.TC_3_ValidateSignUpPage">
+        <test-method is-config="true" signature="appiumSetUp()[pri:0, instance:AndroidTests.TC_3_ValidateSignUpPage@1ce24091]" started-at="2025-11-21T09:57:00 IST" name="appiumSetUp" finished-at="2025-11-21T09:57:14 IST" duration-ms="14193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- appiumSetUp -->
+        <test-method is-config="true" signature="resetToHomepage()[pri:0, instance:AndroidTests.TC_3_ValidateSignUpPage@1ce24091]" started-at="2025-11-21T09:57:14 IST" name="resetToHomepage" finished-at="2025-11-21T09:57:18 IST" duration-ms="3917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToHomepage -->
+        <test-method signature="fillForm()[pri:0, instance:AndroidTests.TC_3_ValidateSignUpPage@1ce24091]" started-at="2025-11-21T09:57:18 IST" name="fillForm" finished-at="2025-11-21T09:57:25 IST" duration-ms="6869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillForm -->
+        <test-method is-config="true" signature="resetToHomepage()[pri:0, instance:AndroidTests.TC_3_ValidateSignUpPage@1ce24091]" started-at="2025-11-21T09:57:25 IST" name="resetToHomepage" finished-at="2025-11-21T09:57:29 IST" duration-ms="3811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToHomepage -->
+        <test-method signature="validateErrorMessage()[pri:0, instance:AndroidTests.TC_3_ValidateSignUpPage@1ce24091]" started-at="2025-11-21T09:57:29 IST" name="validateErrorMessage" finished-at="2025-11-21T09:57:35 IST" duration-ms="6452" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Please enter] but found [Please enter your name]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Please enter] but found [Please enter your name]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at AndroidTests.TC_3_ValidateSignUpPage.validateErrorMessage(TC_3_ValidateSignUpPage.java:55)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateErrorMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:AndroidTests.TC_3_ValidateSignUpPage@1ce24091]" started-at="2025-11-21T09:57:36 IST" name="tearDown" finished-at="2025-11-21T09:57:36 IST" duration-ms="16" status="FAIL">
+          <exception class="org.openqa.selenium.remote.UnreachableBrowserException">
+            <message>
+              <![CDATA[Error communicating with the remote browser. It may have died.
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [9fa18138-bfd0-4be9-9d59-beb5ec6da437, quit []]
+Capabilities {appium:adbExecTimeout: 60000000, appium:app: D:\FLM2ndJuneWS\AppiumAutom..., appium:appPackage: com.androidsample.generalstore, appium:appWaitActivity: com.androidsample.generalst..., appium:autoGrantPermissions: true, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000000, app: D:\FLM2ndJuneWS\AppiumAutom..., appWaitActivity: com.androidsample.generalst..., autoGrantPermissions: true, automationName: UIAutomator2, deviceName: mounikaEmulator, newCommandTimeout: 40000, platformName: ANDROID, uiautomator2ServerInstallTimeout: 60000000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: samsung, appium:deviceModel: SM-A325F, appium:deviceName: RZ8T31J8FWH, appium:deviceScreenDensity: 406, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: RZ8T31J8FWH, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 40000, appium:pixelRatio: 2.5375001, appium:platformVersion: 13, appium:statBarHeight: 78, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000000, appium:viewportRect: {height: 2322, left: 0, top: 78, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 9fa18138-bfd0-4be9-9d59-beb5ec6da437]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [9fa18138-bfd0-4be9-9d59-beb5ec6da437, quit []]
+Capabilities {appium:adbExecTimeout: 60000000, appium:app: D:\FLM2ndJuneWS\AppiumAutom..., appium:appPackage: com.androidsample.generalstore, appium:appWaitActivity: com.androidsample.generalst..., appium:autoGrantPermissions: true, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000000, app: D:\FLM2ndJuneWS\AppiumAutom..., appWaitActivity: com.androidsample.generalst..., autoGrantPermissions: true, automationName: UIAutomator2, deviceName: mounikaEmulator, newCommandTimeout: 40000, platformName: ANDROID, uiautomator2ServerInstallTimeout: 60000000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: samsung, appium:deviceModel: SM-A325F, appium:deviceName: RZ8T31J8FWH, appium:deviceScreenDensity: 406, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: RZ8T31J8FWH, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 40000, appium:pixelRatio: 2.5375001, appium:platformVersion: 13, appium:statBarHeight: 78, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000000, appium:viewportRect: {height: 2322, left: 0, top: 78, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 9fa18138-bfd0-4be9-9d59-beb5ec6da437
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:588)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:634)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:230)
+at org.openqa.selenium.remote.RemoteWebDriver.quit(RemoteWebDriver.java:458)
+at utils.AndroidBaseTest.tearDown(AndroidBaseTest.java:57)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassConfigurations(TestMethodWorker.java:238)
+at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassMethods(TestMethodWorker.java:223)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:137)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:500)
+at io.appium.java_client.internal.filters.AppiumIdempotencyFilter.lambda$apply$0(AppiumIdempotencyFilter.java:35)
+at io.appium.java_client.internal.filters.AppiumUserAgentFilter.lambda$apply$0(AppiumUserAgentFilter.java:86)
+at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:387)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.net.ConnectException
+at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:574)
+at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:123)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:459)
+... 9 more
+Caused by: java.net.ConnectException
+at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1068)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:198)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:230)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:206)
+at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934)
+at java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911)
+at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773)
+... 3 more
+Caused by: java.nio.channels.ClosedChannelException
+at java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195)
+at java.base/sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760)
+at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:183)
+at java.base/java.security.AccessController.doPrivileged(AccessController.java:569)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:185)
+... 9 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.remote.UnreachableBrowserException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- AndroidTests.TC_3_ValidateSignUpPage -->
+    </test> <!-- validateFormPage -->
+    <test started-at="2025-11-21T09:57:37 IST" name="Add Products To Cart And Place Order" finished-at="2025-11-21T09:59:34 IST" duration-ms="117202">
+      <class name="AndroidTests.TC_1_addProductsToCartAndPlaceOrder">
+        <test-method is-config="true" signature="appiumSetUp()[pri:0, instance:AndroidTests.TC_1_addProductsToCartAndPlaceOrder@10d68fcd]" started-at="2025-11-21T09:57:37 IST" name="appiumSetUp" finished-at="2025-11-21T09:57:49 IST" duration-ms="11923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- appiumSetUp -->
+        <test-method is-config="true" signature="resetToHomepage()[pri:0, instance:AndroidTests.TC_1_addProductsToCartAndPlaceOrder@10d68fcd]" started-at="2025-11-21T09:57:49 IST" name="resetToHomepage" finished-at="2025-11-21T09:57:53 IST" duration-ms="3879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToHomepage -->
+        <test-method signature="validationOfCartJourney(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:AndroidTests.TC_1_addProductsToCartAndPlaceOrder@10d68fcd]" started-at="2025-11-21T09:57:53 IST" name="validationOfCartJourney" data-provider="getData" finished-at="2025-11-21T09:58:26 IST" duration-ms="32888" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Argentina]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Reyaz]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[male]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc, findElement {using=-android uiautomator, value=new UiScrollable(new UiSelector()).scrollIntoView(textContains("Jordan 6 Rings"))}]
+Capabilities {appium:adbExecTimeout: 60000000, appium:app: D:\FLM2ndJuneWS\AppiumAutom..., appium:appPackage: com.androidsample.generalstore, appium:appWaitActivity: com.androidsample.generalst..., appium:autoGrantPermissions: true, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000000, app: D:\FLM2ndJuneWS\AppiumAutom..., appWaitActivity: com.androidsample.generalst..., autoGrantPermissions: true, automationName: UIAutomator2, deviceName: mounikaEmulator, newCommandTimeout: 40000, platformName: ANDROID, uiautomator2ServerInstallTimeout: 60000000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: samsung, appium:deviceModel: SM-A325F, appium:deviceName: RZ8T31J8FWH, appium:deviceScreenDensity: 406, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: RZ8T31J8FWH, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 40000, appium:pixelRatio: 2.5375001, appium:platformVersion: 13, appium:statBarHeight: 78, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000000, appium:viewportRect: {height: 2322, left: 0, top: 78, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc, findElement {using=-android uiautomator, value=new UiScrollable(new UiSelector()).scrollIntoView(textContains("Jordan 6 Rings"))}]
+Capabilities {appium:adbExecTimeout: 60000000, appium:app: D:\FLM2ndJuneWS\AppiumAutom..., appium:appPackage: com.androidsample.generalstore, appium:appWaitActivity: com.androidsample.generalst..., appium:autoGrantPermissions: true, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000000, app: D:\FLM2ndJuneWS\AppiumAutom..., appWaitActivity: com.androidsample.generalst..., autoGrantPermissions: true, automationName: UIAutomator2, deviceName: mounikaEmulator, newCommandTimeout: 40000, platformName: ANDROID, uiautomator2ServerInstallTimeout: 60000000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: samsung, appium:deviceModel: SM-A325F, appium:deviceName: RZ8T31J8FWH, appium:deviceScreenDensity: 406, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: RZ8T31J8FWH, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 40000, appium:pixelRatio: 2.5375001, appium:platformVersion: 13, appium:statBarHeight: 78, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000000, appium:viewportRect: {height: 2322, left: 0, top: 78, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+at utils.AndroidActions.scrollToElement(AndroidActions.java:27)
+at androidPages.ProductCataloguePage.addProductsToCart(ProductCataloguePage.java:30)
+at AndroidTests.TC_1_addProductsToCartAndPlaceOrder.validationOfCartJourney(TC_1_addProductsToCartAndPlaceOrder.java:43)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validationOfCartJourney -->
+        <test-method is-config="true" signature="resetToHomepage()[pri:0, instance:AndroidTests.TC_1_addProductsToCartAndPlaceOrder@10d68fcd]" started-at="2025-11-21T09:58:27 IST" name="resetToHomepage" finished-at="2025-11-21T09:58:30 IST" duration-ms="3760" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToHomepage -->
+        <test-method signature="validationOfCartJourney(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:AndroidTests.TC_1_addProductsToCartAndPlaceOrder@10d68fcd]" started-at="2025-11-21T09:58:30 IST" name="validationOfCartJourney" data-provider="getData" finished-at="2025-11-21T09:58:57 IST" duration-ms="26349" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Australia]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Vamsi]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[male]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validationOfCartJourney -->
+        <test-method is-config="true" signature="resetToHomepage()[pri:0, instance:AndroidTests.TC_1_addProductsToCartAndPlaceOrder@10d68fcd]" started-at="2025-11-21T09:58:57 IST" name="resetToHomepage" finished-at="2025-11-21T09:59:01 IST" duration-ms="3785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToHomepage -->
+        <test-method signature="validationOfCartJourney(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:AndroidTests.TC_1_addProductsToCartAndPlaceOrder@10d68fcd]" started-at="2025-11-21T09:59:01 IST" name="validationOfCartJourney" data-provider="getData" finished-at="2025-11-21T09:59:33 IST" duration-ms="32740" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Angola]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sravani]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[female]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc, findElement {using=-android uiautomator, value=new UiScrollable(new UiSelector()).scrollIntoView(textContains("Jordan 6 Rings"))}]
+Capabilities {appium:adbExecTimeout: 60000000, appium:app: D:\FLM2ndJuneWS\AppiumAutom..., appium:appPackage: com.androidsample.generalstore, appium:appWaitActivity: com.androidsample.generalst..., appium:autoGrantPermissions: true, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000000, app: D:\FLM2ndJuneWS\AppiumAutom..., appWaitActivity: com.androidsample.generalst..., autoGrantPermissions: true, automationName: UIAutomator2, deviceName: mounikaEmulator, newCommandTimeout: 40000, platformName: ANDROID, uiautomator2ServerInstallTimeout: 60000000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: samsung, appium:deviceModel: SM-A325F, appium:deviceName: RZ8T31J8FWH, appium:deviceScreenDensity: 406, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: RZ8T31J8FWH, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 40000, appium:pixelRatio: 2.5375001, appium:platformVersion: 13, appium:statBarHeight: 78, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000000, appium:viewportRect: {height: 2322, left: 0, top: 78, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc, findElement {using=-android uiautomator, value=new UiScrollable(new UiSelector()).scrollIntoView(textContains("Jordan 6 Rings"))}]
+Capabilities {appium:adbExecTimeout: 60000000, appium:app: D:\FLM2ndJuneWS\AppiumAutom..., appium:appPackage: com.androidsample.generalstore, appium:appWaitActivity: com.androidsample.generalst..., appium:autoGrantPermissions: true, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000000, app: D:\FLM2ndJuneWS\AppiumAutom..., appWaitActivity: com.androidsample.generalst..., autoGrantPermissions: true, automationName: UIAutomator2, deviceName: mounikaEmulator, newCommandTimeout: 40000, platformName: ANDROID, uiautomator2ServerInstallTimeout: 60000000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: samsung, appium:deviceModel: SM-A325F, appium:deviceName: RZ8T31J8FWH, appium:deviceScreenDensity: 406, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: RZ8T31J8FWH, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 40000, appium:pixelRatio: 2.5375001, appium:platformVersion: 13, appium:statBarHeight: 78, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000000, appium:viewportRect: {height: 2322, left: 0, top: 78, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+at utils.AndroidActions.scrollToElement(AndroidActions.java:27)
+at androidPages.ProductCataloguePage.addProductsToCart(ProductCataloguePage.java:30)
+at AndroidTests.TC_1_addProductsToCartAndPlaceOrder.validationOfCartJourney(TC_1_addProductsToCartAndPlaceOrder.java:43)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validationOfCartJourney -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:AndroidTests.TC_1_addProductsToCartAndPlaceOrder@10d68fcd]" started-at="2025-11-21T09:59:34 IST" name="tearDown" finished-at="2025-11-21T09:59:34 IST" duration-ms="7" status="FAIL">
+          <exception class="org.openqa.selenium.remote.UnreachableBrowserException">
+            <message>
+              <![CDATA[Error communicating with the remote browser. It may have died.
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc, quit []]
+Capabilities {appium:adbExecTimeout: 60000000, appium:app: D:\FLM2ndJuneWS\AppiumAutom..., appium:appPackage: com.androidsample.generalstore, appium:appWaitActivity: com.androidsample.generalst..., appium:autoGrantPermissions: true, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000000, app: D:\FLM2ndJuneWS\AppiumAutom..., appWaitActivity: com.androidsample.generalst..., autoGrantPermissions: true, automationName: UIAutomator2, deviceName: mounikaEmulator, newCommandTimeout: 40000, platformName: ANDROID, uiautomator2ServerInstallTimeout: 60000000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: samsung, appium:deviceModel: SM-A325F, appium:deviceName: RZ8T31J8FWH, appium:deviceScreenDensity: 406, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: RZ8T31J8FWH, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 40000, appium:pixelRatio: 2.5375001, appium:platformVersion: 13, appium:statBarHeight: 78, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000000, appium:viewportRect: {height: 2322, left: 0, top: 78, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc, quit []]
+Capabilities {appium:adbExecTimeout: 60000000, appium:app: D:\FLM2ndJuneWS\AppiumAutom..., appium:appPackage: com.androidsample.generalstore, appium:appWaitActivity: com.androidsample.generalst..., appium:autoGrantPermissions: true, appium:automationName: UIAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000000, app: D:\FLM2ndJuneWS\AppiumAutom..., appWaitActivity: com.androidsample.generalst..., autoGrantPermissions: true, automationName: UIAutomator2, deviceName: mounikaEmulator, newCommandTimeout: 40000, platformName: ANDROID, uiautomator2ServerInstallTimeout: 60000000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: samsung, appium:deviceModel: SM-A325F, appium:deviceName: RZ8T31J8FWH, appium:deviceScreenDensity: 406, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: RZ8T31J8FWH, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 40000, appium:pixelRatio: 2.5375001, appium:platformVersion: 13, appium:statBarHeight: 78, appium:takesScreenshot: true, appium:uiautomator2ServerInstallTimeout: 60000000, appium:viewportRect: {height: 2322, left: 0, top: 78, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e82ee392-5ca9-4c5c-8f3b-aa66b5cfa8cc
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:588)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:634)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:230)
+at org.openqa.selenium.remote.RemoteWebDriver.quit(RemoteWebDriver.java:458)
+at utils.AndroidBaseTest.tearDown(AndroidBaseTest.java:57)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassConfigurations(TestMethodWorker.java:238)
+at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassMethods(TestMethodWorker.java:223)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:137)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:500)
+at io.appium.java_client.internal.filters.AppiumIdempotencyFilter.lambda$apply$0(AppiumIdempotencyFilter.java:35)
+at io.appium.java_client.internal.filters.AppiumUserAgentFilter.lambda$apply$0(AppiumUserAgentFilter.java:86)
+at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:387)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.net.ConnectException
+at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:574)
+at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:123)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:459)
+... 9 more
+Caused by: java.net.ConnectException
+at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1068)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:198)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:230)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:206)
+at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934)
+at java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911)
+at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773)
+... 3 more
+Caused by: java.nio.channels.ClosedChannelException
+at java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195)
+at java.base/sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760)
+at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:183)
+at java.base/java.security.AccessController.doPrivileged(AccessController.java:569)
+at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:185)
+... 9 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.remote.UnreachableBrowserException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- AndroidTests.TC_1_addProductsToCartAndPlaceOrder -->
+    </test> <!-- Add Products To Cart And Place Order -->
+    <test started-at="2025-11-21T09:59:34 IST" name="Total Sum Of Products In Cart" finished-at="2025-11-21T09:59:34 IST" duration-ms="2">
+    </test> <!-- Total Sum Of Products In Cart -->
+  </suite> <!-- Suite -->
+</testng-results>

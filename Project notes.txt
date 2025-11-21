@@ -1,0 +1,49 @@
+************************************
+Appium Project
+************************************
+21st November - Friday
+------------------------------------
+
+explain appium project structure ?
+
+AppiumAutomationFramework
+			|
+		src/main/java
+		     |
+			  - androidPages
+			       |
+				    - SignUpPage.java
+					- ProductCataloguePage.java
+					- CartPage.java
+				   
+			  - iosPages
+			       |
+				    HomePage.java
+			  - utils
+			       |
+				    - AndroidActions.java
+					- AndroidBaseTest.java
+					- AppiumCommonUtils.java
+					- ExtentReportsConfiguration.java
+					- IOSActions.java
+					- IOSBaseTest.java
+					- Listeners.java
+					
+		
+			src/test/java
+					|
+					 - AndroidTests
+					    |
+						 TC_1_addProductsToCartAndPlaceOrder.java
+						 TC_2_validateTotalSumOfProdcutsInCart.java
+						 TC_3_ValidateSignUpPage.java
+					 - iosTests
+					     |
+						 TC_1_validateAlerts.java
+			src/main/resources
+			            |
+						General-Store.apk
+						testData.properties
+		Reports
+		pom.xml
+		testng.xml
